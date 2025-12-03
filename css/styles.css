@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: #0e0e0e;
+  color: #f8f8f8;
+  font-family: 'Poppins', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+.navbar .logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #d1b06b;
+  letter-spacing: 1px;
+}
+.navbar .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.navbar .nav-links a {
+  text-decoration: none;
+  color: #f8f8f8;
+  transition: color 0.25s ease;
+}
+.navbar .nav-links a:hover {
+  color: #d1b06b;
+}
+.hero {
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)), url('ruta/tu_imagen_principal.jpg') center / cover no-repeat;
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px;
+}
+.hero .hero-text {
+  max-width: 600px;
+}
+.hero .hero-text h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: #d1b06b;
+}
+.hero .hero-text p {
+  opacity: 0.9;
+  margin-bottom: 20px;
+}
+.hero .hero-text .btn {
+  background: #d1b06b;
+  color: #0e0e0e;
+  padding: 12px 25px;
+  border-radius: 5px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  transition: background 0.25s ease;
+}
+.hero .hero-text .btn:hover {
+  background: #dbc18a;
+}
+.products {
+  padding: 60px 40px;
+  text-align: center;
+}
+.products h2 {
+  color: #d1b06b;
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+.products .grid {
+  display: grid;
+  gap: 30px;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+.products .card {
+  background: #f8f8f8;
+  color: #0e0e0e;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.products .card:hover {
+  transform: translateY(-8px);
+}
+.products .card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  display: block;
+}
+.products .card h3 {
+  margin-bottom: 5px;
+  color: #d1b06b;
+}
+@media (max-width: 700px) {
+  .hero {
+    height: auto;
+    padding: 40px 20px;
+  }
+  .hero .hero-text h1 {
+    font-size: 2rem;
+  }
+  .nav-links {
+    display: none;
+  }
+}
